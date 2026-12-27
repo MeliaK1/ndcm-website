@@ -161,7 +161,7 @@
     "authors": "A Poupkou, N Liora, S Kontos, G Grivas, KM Fameli, D Tsiaousidis, ...",
     "publication": "Scientific Reports 16 (1), 3805, 2026",
     "year": "2026",
-    "citations": 5,
+    "citations": 6,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:oqD4_j7ulsYC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -247,9 +247,22 @@
     ]
   },
   {
+    "id": "nMuRV_cAAAAJ:Gb6Hms-Uo9kC",
+    "title": "Impact of Climate Change on Solar PV power potential in the Eastern Mediterranean and Middle East",
+    "authors": "N Papadimitriou, A Chatzopoulou, T Stavraka, K Douvis, S Misios, ...",
+    "publication": "Solar Energy Advances, 100170, 2026",
+    "year": "2026",
+    "citations": 0,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:Gb6Hms-Uo9kC",
+    "scholarProfileId": "nMuRV_cAAAAJ",
+    "researchers": [
+      "Christos Zerefos"
+    ]
+  },
+  {
     "id": "nMuRV_cAAAAJ:xyvS_IvSCKsC",
     "title": "Insights into the effects of climate variability and agricultural practices on olive orchards in Messenia, Greece: A field experiment study",
-    "authors": "C Pantazis, S Solomos, P Nastos, G Maneas, O Kairis, M Centrito, ...",
+    "authors": "C Pantazis, S Solomos, P Nastos, G Maneas, O Kairis, M Centritto, ...",
     "publication": "Chemosphere 410, 145054, 2026",
     "year": "2026",
     "citations": 2,
@@ -283,6 +296,19 @@
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
+    ]
+  },
+  {
+    "id": "z4j5_IIAAAAJ:Oc-rVwKPngoC",
+    "title": "Monte Carlo modeling of the Voyager low energy charged particle (LECP)–low energy magnetospheric particle analyzer (LEMPA) instrument response",
+    "authors": "GD Berland, ME Hill, RL McNutt, R Nikoukar, P Kollmann, S Krimigis, ...",
+    "publication": "Review of Scientific Instruments 97 (12), 2026",
+    "year": "2026",
+    "citations": 0,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:Oc-rVwKPngoC",
+    "scholarProfileId": "z4j5_IIAAAAJ",
+    "researchers": [
+      "Stamatios Krimigis"
     ]
   },
   {
@@ -343,7 +369,7 @@
     "authors": "N Papadimitriou, I Fountoulakis, A Gkikas, K Papachristopoulou, ...",
     "publication": "Atmospheric Measurement Techniques 19 (4), 1227-1244, 2026",
     "year": "2026",
-    "citations": 4,
+    "citations": 6,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:BJtnxTr0fRcC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -1578,7 +1604,7 @@
     "authors": "G Pescaroli, S Dryhurst, GM Karagiannis",
     "publication": "Frontiers in Communication 10, 1451800, 2025",
     "year": "2025",
-    "citations": 29,
+    "citations": 30,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J9ARrjgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J9ARrjgAAAAJ:kzcrU_BdoSEC",
     "scholarProfileId": "J9ARrjgAAAAJ",
     "researchers": [
@@ -2009,7 +2035,7 @@
     "publication": "NASA Planetary Data System, 224, 2025",
     "year": "2025",
     "citations": 0,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:6TexfgwXQfYC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:6TexfgwXQfYC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -2164,7 +2190,7 @@
     "authors": "A Moustaka, MB Korras-Carraca, K Papachristopoulou, M Stamatis, ...",
     "publication": "Remote Sensing 16 (10), 1689, 2024",
     "year": "2024",
-    "citations": 10,
+    "citations": 11,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:R22Rs3tN8aoC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -2281,7 +2307,7 @@
     "authors": "H Eskes, A Tsikerdekis, M Ades, M Alexe, AC Benedictow, Y Bennouna, ...",
     "publication": "Atmospheric Chemistry and Physics 24 (16), 9475-9514, 2024",
     "year": "2024",
-    "citations": 37,
+    "citations": 41,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:TesyEGJKHF4C",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -2333,7 +2359,7 @@
     "authors": "C Spyrou, M Koukoula, PM Saviolakis, C Zerefos, M Loupis, C Masouras, ...",
     "publication": "Sustainability 16 (22), 9729, 2024",
     "year": "2024",
-    "citations": 21,
+    "citations": 22,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:vnF2_uLGgtgC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -2541,7 +2567,7 @@
     "authors": "CE Synolakis, GM Karagiannis",
     "publication": "PNAS nexus 3 (5), pgae151, 2024",
     "year": "2024",
-    "citations": 92,
+    "citations": 93,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:wE-fMHVdjMkC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -2698,7 +2724,7 @@
     "authors": "J Kapsomenakis, C Douvis, A Poupkou, S Zerefos, S Solomos, T Stavraka, ...",
     "publication": "Environment, Development and Sustainability 25 (12), 14519-14544, 2023",
     "year": "2023",
-    "citations": 93,
+    "citations": 95,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:TaaCk18tZOkC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -2802,7 +2828,7 @@
     "authors": "A Masoom, I Fountoulakis, S Kazadzis, IP Raptis, A Kampouri, ...",
     "publication": "Atmospheric Chemistry and Physics 23 (14), 8487-8514, 2023",
     "year": "2023",
-    "citations": 63,
+    "citations": 64,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:BOlwja0KXvYC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -2815,7 +2841,7 @@
     "authors": "C Zerefos, I Fountoulakis, K Eleftheratos, A Kazantzidis",
     "publication": "Physiological reviews, 2023",
     "year": "2023",
-    "citations": 42,
+    "citations": 44,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:Og1tA8FjbJAC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -2880,7 +2906,7 @@
     "authors": "AS Fokas, AR Its, AA Kapaev, VY Novokshenov",
     "publication": "American Mathematical Society, 2023",
     "year": "2023",
-    "citations": 818,
+    "citations": 824,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:nb7KW1ujOQ8C",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -3127,7 +3153,7 @@
     "authors": "P Lynett, M McCann, Z Zhou, W Renteria, J Borrero, D Greer, O Fa’anunu, ...",
     "publication": "Nature 609 (7928), 728-733, 2022",
     "year": "2022",
-    "citations": 202,
+    "citations": 203,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:mWEH9CqjF64C",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -3362,7 +3388,7 @@
     "authors": "R Nikoukar, ME Hill, L Brown, J Kota, RB Decker, K Dialynas, ...",
     "publication": "The Astrophysical Journal 934 (1), 41, 2022",
     "year": "2022",
-    "citations": 4,
+    "citations": 5,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:HOg0WoviCygC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -3441,7 +3467,7 @@
     "authors": "NE Protonotarios, AS Fokas, GA Kastis, N Dikaios",
     "publication": "IT Professional 24 (5), 30-36, 2022",
     "year": "2022",
-    "citations": 7,
+    "citations": 8,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:6VlyvFCUEfcC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -3662,7 +3688,7 @@
     "authors": "M Abdelmeguid, A Elbanna, X Ma, F Amlani, H Bhat, C Synolakis, ...",
     "publication": "AGU Fall Meeting Abstracts 2021, NH25B-0559, 2021",
     "year": "2021",
-    "citations": 55,
+    "citations": 56,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:mUJArPsKIAAC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -3961,7 +3987,7 @@
     "authors": "A Pavlidis, E Floratos",
     "publication": "Physical Review A 103 (3), 032417, 2021",
     "year": "2021",
-    "citations": 68,
+    "citations": 69,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:kRWSkSYxWN8C",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -4099,12 +4125,25 @@
     ]
   },
   {
+    "id": "J9ARrjgAAAAJ:evX43VCCuoAC",
+    "title": "The Landscape of Hybrid Threats: A Conceptual Model. Publications Office of the European Union",
+    "authors": "G Giannopoulos, H Smith, M Theocharidou, P Cullen, C Juola, ...",
+    "publication": "",
+    "year": "2021",
+    "citations": 5,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J9ARrjgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J9ARrjgAAAAJ:evX43VCCuoAC",
+    "scholarProfileId": "J9ARrjgAAAAJ",
+    "researchers": [
+      "Georgios Marios Karagiannis"
+    ]
+  },
+  {
     "id": "20dnM4UAAAAJ:F1b5ZUV5XREC",
     "title": "The unified transform for evolution equations on the half‐line with time‐periodic boundary conditions",
     "authors": "AS Fokas, MC van der Weele",
     "publication": "Studies in Applied Mathematics 147 (4), 1339-1368, 2021",
     "year": "2021",
-    "citations": 14,
+    "citations": 15,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:F1b5ZUV5XREC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -4208,7 +4247,7 @@
     "authors": "N Maravelakis, N Kalligeris, PJ Lynett, VL Skanavis, CE Synolakis",
     "publication": "Coastal Engineering 169, 103973, 2021",
     "year": "2021",
-    "citations": 22,
+    "citations": 23,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:w1MjKQ0l0TYC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -4353,7 +4392,7 @@
     "authors": "S Leweke, V Michel, AS Fokas",
     "publication": "Inverse Problems 36 (3), 035003, 2020",
     "year": "2020",
-    "citations": 10,
+    "citations": 11,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:kVjdVfd2voEC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -4951,7 +4990,7 @@
     "authors": "PH Oleinik, TB Trombetta, RC Guimarães, E de Paula Kirinus, ...",
     "publication": "Sustainable Energy Technologies and Assessments 31, 262-272, 2019",
     "year": "2019",
-    "citations": 13,
+    "citations": 14,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:hSRAE-fF4OAC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -4977,7 +5016,7 @@
     "authors": "SM Krimigis, RB Decker, EC Roelof, ME Hill, CO Bostrom, K Dialynas, ...",
     "publication": "Nature Astronomy 3 (11), 997-1006, 2019",
     "year": "2019",
-    "citations": 108,
+    "citations": 109,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:vkDViGfkvYEC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -5120,7 +5159,7 @@
     "authors": "SA Stern, HA Weaver, JR Spencer, CB Olkin, GR Gladstone, WM Grundy, ...",
     "publication": "Science 364 (6441), eaaw9771, 2019",
     "year": "2019",
-    "citations": 225,
+    "citations": 226,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:Sw8WaQuuSIgC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -5510,7 +5549,7 @@
     "authors": "K Garane, ME Koukouli, T Verhoelst, C Lerot, KP Heue, V Fioletov, ...",
     "publication": "Atmospheric Measurement Techniques 12 (10), 5263-5287, 2019",
     "year": "2019",
-    "citations": 185,
+    "citations": 187,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:wMgC3FpKEyYC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -5810,7 +5849,7 @@
     "authors": "A Fernandez, AS Fokas",
     "publication": "Journal of Mathematical Analysis and Applications 465 (1), 423-458, 2018",
     "year": "2018",
-    "citations": 8,
+    "citations": 9,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:Y5dfb0dijaUC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -6487,7 +6526,7 @@
     "publication": "EGU General Assembly Conference Abstracts, 15311, 2018",
     "year": "2018",
     "citations": 0,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:C2yK8tfAHAgC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:C2yK8tfAHAgC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -6538,7 +6577,7 @@
     "authors": "A Fernandez, EA Spence, AS Fokas",
     "publication": "IMA Journal of Applied Mathematics 83 (1), 204-242, 2018",
     "year": "2018",
-    "citations": 3,
+    "citations": 4,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:jFemdcug13IC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -6681,7 +6720,7 @@
     "authors": "S Foteinis, J Hancock, N Mazarakis, T Tsoutsos, CE Synolakis",
     "publication": "Energy 138, 500-508, 2017",
     "year": "2017",
-    "citations": 36,
+    "citations": 37,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:uDGL6kOW6j0C",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -7749,7 +7788,7 @@
     "authors": "J Luterbacher, JP Werner, JE Smerdon, L Fernández-Donado, ...",
     "publication": "Environmental research letters 11 (2), 024001, 2016",
     "year": "2016",
-    "citations": 514,
+    "citations": 515,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:nVrZBo8bIpAC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -7840,7 +7879,7 @@
     "authors": "LF Burlaga, NF Ness, JD Richardson, RB Decker, SM Krimigis",
     "publication": "The Astrophysical Journal 818 (2), 147, 2016",
     "year": "2016",
-    "citations": 23,
+    "citations": 24,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:mu2_AnMl8iYC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -7866,7 +7905,7 @@
     "authors": "AS Fokas",
     "publication": "Nonlinearity 29 (2), 319-324, 2016",
     "year": "2016",
-    "citations": 349,
+    "citations": 350,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:mlAyqtXpCwEC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -7879,7 +7918,7 @@
     "authors": "DJ McComas, N Alexander, N Angold, S Bale, C Beebe, B Birdwell, ...",
     "publication": "Space Science Reviews 204 (1), 187-256, 2016",
     "year": "2016",
-    "citations": 331,
+    "citations": 332,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:Amrzk_ktLr0C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -8399,7 +8438,7 @@
     "authors": "B Abelev, J Adam, D Adamová, MM Aggarwal, M Agnello, A Agostinelli, ...",
     "publication": "Physical Review C 91 (2), 024609, 2015",
     "year": "2015",
-    "citations": 485,
+    "citations": 484,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:TIZ-Mc8IlK0C",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -8516,7 +8555,7 @@
     "authors": "A Inness, AM Blechschmidt, I Bouarar, S Chabrillat, M Crepulja, ...",
     "publication": "Atmospheric chemistry and physics 15 (9), 5275-5303, 2015",
     "year": "2015",
-    "citations": 168,
+    "citations": 169,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:Y0pCki6q_DkC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -8828,7 +8867,7 @@
     "authors": "D Founda, F Pierros, M Petrakis, C Zerefos",
     "publication": "Atmospheric Research 161, 1-13, 2015",
     "year": "2015",
-    "citations": 145,
+    "citations": 146,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:5bg8sr1QxYwC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -8958,7 +8997,7 @@
     "authors": "B Abelev, J Adam, D Adamová, MM Aggarwal, M Agnello, A Agostinelli, ...",
     "publication": "Physics Letters B 741, 38-50, 2015",
     "year": "2015",
-    "citations": 92,
+    "citations": 93,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:KUbvn5osdkgC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -9128,7 +9167,7 @@
     "authors": "B Abelev, J Adam, D Adamová, MM Aggarwal, GA Rinella, M Agnello, ...",
     "publication": "Physics Letters B 740, 105-117, 2015",
     "year": "2015",
-    "citations": 141,
+    "citations": 142,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:kNdYIx-mwKoC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -9428,7 +9467,7 @@
     "authors": "H Eskes, V Huijnen, A Arola, A Benedictow, AM Blechschmidt, E Botek, ...",
     "publication": "Geoscientific model development 8 (11), 3523-3543, 2015",
     "year": "2015",
-    "citations": 53,
+    "citations": 54,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:MpfHP-DdYjUC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -9532,7 +9571,7 @@
     "authors": "G Economou, G Panagopoulos, A Karamanos, P Tarantilis, D Kalivas, ...",
     "publication": "Industrial Crops and Products 54, 62-69, 2014",
     "year": "2014",
-    "citations": 21,
+    "citations": 22,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=9jF1GewAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jF1GewAAAAJ:XiSMed-E-HIC",
     "scholarProfileId": "9jF1GewAAAAJ",
     "researchers": [
@@ -9571,7 +9610,7 @@
     "authors": "B Abelev, J Adam, D Adamova, MM Aggarwal, M Agnello, A Agostinelli, ...",
     "publication": "Physical Review C 90 (3), 034904, 2014",
     "year": "2014",
-    "citations": 319,
+    "citations": 318,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:BwyfMAYsbu0C",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -9766,7 +9805,7 @@
     "authors": "AS Fokas, K Kalimeris",
     "publication": "Computational Methods and Function Theory 14 (1), 1-33, 2014",
     "year": "2014",
-    "citations": 21,
+    "citations": 22,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:sJsF-0ZLhtgC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -9922,7 +9961,7 @@
     "authors": "B Abelev, J Adam, D Adamová, MM Aggarwal, G Aglieri Rinella, ...",
     "publication": "Physical review letters 113 (23), 232504, 2014",
     "year": "2014",
-    "citations": 328,
+    "citations": 331,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:HoB7MX3m0LUC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -9948,7 +9987,7 @@
     "authors": "CS Zerefos, P Tetsis, A Kazantzidis, V Amiridis, SC Zerefos, J Luterbacher, ...",
     "publication": "Atmospheric Chemistry and Physics 14 (6), 2987-3015, 2014",
     "year": "2014",
-    "citations": 77,
+    "citations": 78,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:CYCckWUYoCcC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -10054,7 +10093,7 @@
     "publication": "40th COSPAR Scientific Assembly 40, C3. 2-2-14, 2014",
     "year": "2014",
     "citations": 0,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:qkm5LKljiV4C",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:qkm5LKljiV4C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -10079,7 +10118,7 @@
     "authors": "B Abelev, J Adam, D Adamová, MM Aggarwal, GA Rinella, M Agnello, ...",
     "publication": "Journal of High Energy Physics 2014 (3), 1-39, 2014",
     "year": "2014",
-    "citations": 446,
+    "citations": 448,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:isC4tDSrTZIC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10131,7 +10170,7 @@
     "authors": "ALICE Collaboration alice-publications@ cern. ch, B Abelev, J Adam, ...",
     "publication": "The European Physical Journal C 74 (8), 2974, 2014",
     "year": "2014",
-    "citations": 358,
+    "citations": 359,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:e5wmG9Sq2KIC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10144,7 +10183,7 @@
     "authors": "B Abelev",
     "publication": "Journal of Instrumentation 9, 2014",
     "year": "2014",
-    "citations": 184,
+    "citations": 186,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:OP4eGU-M3BUC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10196,7 +10235,7 @@
     "authors": "B Abelev, J Adam, D Adamova, AM Adare, MM Aggarwal, GA Rinella, ...",
     "publication": "Physics Letters B 728, 216-227, 2014",
     "year": "2014",
-    "citations": 692,
+    "citations": 694,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:RGFaLdJalmkC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10209,7 +10248,7 @@
     "authors": "B Abelev, J Adam, D Adamová, MM Aggarwal, G Aglieri Rinella, ...",
     "publication": "Physical Review C 90 (5), 054901, 2014",
     "year": "2014",
-    "citations": 492,
+    "citations": 494,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:LkGwnXOMwfcC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10235,7 +10274,7 @@
     "authors": "B Abelev, J Adam, D Adamova, AM Adare, MM Aggarwal, GA Rinella, ...",
     "publication": "Physics Letters B 728, 25-38, 2014",
     "year": "2014",
-    "citations": 1024,
+    "citations": 1026,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:W5xh706n7nkC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10300,7 +10339,7 @@
     "authors": "ALICE Collaboration alice-publications@ cern. ch, B Abelev, J Adam, ...",
     "publication": "The European Physical Journal C 74 (10), 3108, 2014",
     "year": "2014",
-    "citations": 192,
+    "citations": 194,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:q-HalDI95KYC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10456,7 +10495,7 @@
     "authors": "B Abelev, J Adam, D Adamová, MM Aggarwal, GA Rinella, M Agnello, ...",
     "publication": "Physics Letters B 736, 196-207, 2014",
     "year": "2014",
-    "citations": 518,
+    "citations": 521,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:IjCSPb-OGe4C",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10729,7 +10768,7 @@
     "authors": "B Abelev, J Adam, D Adamová, MM Aggarwal, M Agnello, A Agostinelli, ...",
     "publication": "The European Physical Journal C 74 (9), 3054, 2014",
     "year": "2014",
-    "citations": 266,
+    "citations": 264,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:eJXPG6dFmWUC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -10976,7 +11015,7 @@
     "authors": "B Abelev, J Adam, D Adamová, AM Adare, MM Aggarwal, ...",
     "publication": "Physical Review C—Nuclear Physics 88 (4), 044910, 2013",
     "year": "2013",
-    "citations": 1303,
+    "citations": 1304,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:hMsQuOkrut0C",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -11015,7 +11054,7 @@
     "authors": "B Abelev, J Adam, D Adamová, AM Adare, MM Aggarwal, ...",
     "publication": "Physical Review C—Nuclear Physics 88 (4), 044909, 2013",
     "year": "2013",
-    "citations": 1267,
+    "citations": 1269,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:_FxGoFyzp5QC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -11080,7 +11119,7 @@
     "authors": "E Abbas, B Abelev, J Adam, D Adamová, AM Adare, MM Aggarwal, ...",
     "publication": "The European Physical Journal C 73 (11), 1-18, 2013",
     "year": "2013",
-    "citations": 539,
+    "citations": 540,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:mvPsJ3kp5DgC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -11548,7 +11587,7 @@
     "authors": "B Abelev, J Adam, D Adamova, AM Adare, M Aggarwal, GA Rinella, ...",
     "publication": "Physics Letters B 719 (1-3), 29-41, 2013",
     "year": "2013",
-    "citations": 2011,
+    "citations": 2017,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:2VqYfGB8ITEC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -11639,7 +11678,7 @@
     "authors": "B Abelev, J Adam, D Adamova, AM Adare, MM Aggarwal, GA Rinella, ...",
     "publication": "Physics Letters B 727 (4-5), 371-380, 2013",
     "year": "2013",
-    "citations": 392,
+    "citations": 394,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:zA6iFVUQeVQC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -11717,7 +11756,7 @@
     "authors": "ALICE collaboration",
     "publication": "Journal of Instrumentation 8 (10), P10016-P10016, 2013",
     "year": "2013",
-    "citations": 1178,
+    "citations": 1176,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:hFOr9nPyWt4C",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -11860,7 +11899,7 @@
     "authors": "B Abelev, JS Real, A Margotti, JG Contreras, T Karavicheva, IC Arsene, ...",
     "publication": "j. Phys. G 41 (CERN-LHCC-2013-024), 087002, 2013",
     "year": "2013",
-    "citations": 840,
+    "citations": 842,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:1sJd4Hv_s6UC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -11925,8 +11964,8 @@
     "authors": "A Inness, F Baier, A Benedetti, I Bouarar, S Chabrillat, H Clark, ...",
     "publication": "Atmospheric chemistry and physics 13 (8), 4073-4109, 2013",
     "year": "2013",
-    "citations": 556,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:-mN3Mh-tlDkC",
+    "citations": 558,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:-mN3Mh-tlDkC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
@@ -12133,7 +12172,7 @@
     "authors": "J Luterbacher, R García-Herrera, AR Allan, BG Alvarez-Castro, G Benito, ...",
     "publication": "The Climate of the Mediterranean Region From the past to the future, 87-185, 2012",
     "year": "2012",
-    "citations": 242,
+    "citations": 243,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:6bLC7aUMtPcC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -12367,7 +12406,7 @@
     "authors": "AS Fokas, O Hauk, V Michel",
     "publication": "Inverse problems 28 (3), 035009, 2012",
     "year": "2012",
-    "citations": 41,
+    "citations": 42,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:0CzhzZyukY4C",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -13043,7 +13082,7 @@
     "authors": "HM Fritz, DA Phillips, A Okayasu, T Shimozono, H Liu, F Mohammed, ...",
     "publication": "Geophysical research letters 39 (7), 2012",
     "year": "2012",
-    "citations": 278,
+    "citations": 279,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:7PzlFSSx8tAC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -13563,7 +13602,7 @@
     "authors": "PT Nastos, CM Philandras, D Founda, CS Zerefos",
     "publication": "International journal of remote sensing 32 (3), 737-750, 2011",
     "year": "2011",
-    "citations": 47,
+    "citations": 49,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:uJ-U7cs_P_0C",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -13706,7 +13745,7 @@
     "authors": "A Kazantzidis, K Eleftheratos, CS Zerefos",
     "publication": "Atmospheric research 102 (4), 452-459, 2011",
     "year": "2011",
-    "citations": 26,
+    "citations": 28,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:2KloaMYe4IUC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -13720,7 +13759,7 @@
     "publication": "Planetary and Space Science 59 (15), 2026-2036, 2011",
     "year": "2011",
     "citations": 42,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:4vMrXwiscB8C",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:4vMrXwiscB8C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -13823,7 +13862,7 @@
     "authors": "HM Fritz, CM Petroff, PA Catalán, R Cienfuegos, P Winckler, N Kalligeris, ...",
     "publication": "Pure and Applied Geophysics 168 (11), 1989-2010, 2011",
     "year": "2011",
-    "citations": 437,
+    "citations": 438,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:ULOm3_A8WrAC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -14070,7 +14109,7 @@
     "authors": "TH Zurbuchen, JM Raines, JA Slavin, DJ Gershman, JA Gilbert, ...",
     "publication": "Science 333 (6051), 1862-1865, 2011",
     "year": "2011",
-    "citations": 140,
+    "citations": 141,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:eJXPG6dFmWUC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -14239,7 +14278,7 @@
     "authors": "A Poupkou, P Zanis, P Nastos, D Papanastasiou, D Melas, K Tourpali, ...",
     "publication": "Theoretical and applied climatology 106 (3), 459-472, 2011",
     "year": "2011",
-    "citations": 100,
+    "citations": 101,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:mNrWkgRL2YcC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -14343,7 +14382,7 @@
     "authors": "A Moore, J Goff, BG McAdoo, HM Fritz, A Gusman, N Kalligeris, K Kalsum, ...",
     "publication": "Pure and Applied Geophysics 168 (11), 1951-1961, 2011",
     "year": "2011",
-    "citations": 95,
+    "citations": 96,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:RYcK_YlVTxYC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -14565,7 +14604,7 @@
     "authors": "E Gerasopoulos, V Amiridis, S Kazadzis, P Kokkalis, K Eleftheratos, ...",
     "publication": "Atmospheric Chemistry and Physics 11 (5), 2145-2159, 2011",
     "year": "2011",
-    "citations": 113,
+    "citations": 114,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:nRpfm8aw39MC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -16151,7 +16190,7 @@
     "authors": "D Founda, HD Kambezidis, M Petrakis, P Zanis, C Zerefos",
     "publication": "Theoretical and applied climatology 97 (3), 385-389, 2009",
     "year": "2009",
-    "citations": 17,
+    "citations": 18,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:YohjEiUPhakC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -16476,7 +16515,7 @@
     "authors": "AJ Karamanos, PT Papastylianou, J Stavrou, C Avgoulas",
     "publication": "Journal of Agronomy and Crop Science 195 (6), 408-419, 2009",
     "year": "2009",
-    "citations": 28,
+    "citations": 29,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=9jF1GewAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jF1GewAAAAJ:8k81kl-MbHgC",
     "scholarProfileId": "9jF1GewAAAAJ",
     "researchers": [
@@ -16762,7 +16801,7 @@
     "authors": "DJ McComas, F Allegrini, P Bochsler, M Bzowski, ER Christian, GB Crew, ...",
     "publication": "Science 326 (5955), 959-962, 2009",
     "year": "2009",
-    "citations": 655,
+    "citations": 657,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:Y0pCki6q_DkC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -17022,7 +17061,7 @@
     "authors": "JA Slavin, MH Acuña, BJ Anderson, DN Baker, M Benna, SA Boardsen, ...",
     "publication": "science 324 (5927), 606-610, 2009",
     "year": "2009",
-    "citations": 291,
+    "citations": 292,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:HDshCWvjkbEC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -17126,7 +17165,7 @@
     "authors": "M Benna, MH Acuna, BJ Anderson, S Barabash, SA Boardsen, ...",
     "publication": "Geophysical research letters 36 (4), 2009",
     "year": "2009",
-    "citations": 13,
+    "citations": 12,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:fbc8zXXH2BUC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -17217,7 +17256,7 @@
     "authors": "J Lenells, AS Fokas",
     "publication": "Nonlinearity 22 (1), 11-27, 2009",
     "year": "2009",
-    "citations": 203,
+    "citations": 204,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:4vMrXwiscB8C",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -17322,7 +17361,7 @@
     "publication": "AGU Fall Meeting Abstracts 2009, SM23C-1626, 2009",
     "year": "2009",
     "citations": 1,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:Xl6nMSl579sC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:Xl6nMSl579sC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -17451,7 +17490,7 @@
     "authors": "M Dougherty, L Esposito, S Krimigis",
     "publication": "Springer Science & Business Media, 2009",
     "year": "2009",
-    "citations": 189,
+    "citations": 191,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:j6V8Syvup0UC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -17542,7 +17581,7 @@
     "authors": "PT Nastos, CS Zerefos",
     "publication": "Atmospheric Research 94 (4), 616-628, 2009",
     "year": "2009",
-    "citations": 165,
+    "citations": 167,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:S16KYo8Pm5AC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -17945,7 +17984,7 @@
     "authors": "AS Fokas",
     "publication": "Conf. Ser. Appl. Math 78, 2008",
     "year": "2008",
-    "citations": 661,
+    "citations": 663,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:sA9dB-pw3HoC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -18010,7 +18049,7 @@
     "authors": "PLF Liu",
     "publication": "World scientific, 2008",
     "year": "2008",
-    "citations": 172,
+    "citations": 173,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:-95Q15plzcUC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -18491,7 +18530,7 @@
     "authors": "EA Okal, CE Synolakis",
     "publication": "Geophysical journal international 172 (3), 995-1015, 2008",
     "year": "2008",
-    "citations": 264,
+    "citations": 265,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:3fE2CSJIrl8C",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -18661,7 +18700,7 @@
     "publication": "AGU Spring Meeting Abstracts 2007, U24A-04, 2008",
     "year": "2008",
     "citations": 0,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:5F1dSjz1ScoC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:5F1dSjz1ScoC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -18907,7 +18946,7 @@
     "authors": "P Schippers, M Blanc, N André, I Dandouras, GR Lewis, LK Gilbert, ...",
     "publication": "Journal of Geophysical Research: Space Physics 113 (A7), 2008",
     "year": "2008",
-    "citations": 498,
+    "citations": 500,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:hqOjcs7Dif8C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -19154,7 +19193,7 @@
     "authors": "SC Solomon, RL McNutt Jr, TR Watters, DJ Lawrence, WC Feldman, ...",
     "publication": "science 321 (5885), 59-62, 2008",
     "year": "2008",
-    "citations": 202,
+    "citations": 203,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:3fE2CSJIrl8C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -19401,7 +19440,7 @@
     "authors": "E Gerasopoulos, CS Zerefos, I Tsagouri, D Founda, V Amiridis, AF Bais, ...",
     "publication": "Atmospheric Chemistry and Physics 8 (17), 5205-5220, 2008",
     "year": "2008",
-    "citations": 134,
+    "citations": 135,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:ruyezt5ZtCIC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -19415,7 +19454,7 @@
     "authors": "L Dengler, B Uslu, A Barberopoulou, J Borrero, C Synolakis",
     "publication": "Seismological Research Letters 79 (5), 608-619, 2008",
     "year": "2008",
-    "citations": 51,
+    "citations": 52,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:O3NaXMp0MMsC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -19532,7 +19571,7 @@
     "authors": "CE Synolakis, EN Bernard, VV Titov, U Kânoğlu, FI Gonzalez",
     "publication": "Pure and Applied Geophysics 165 (11), 2197-2228, 2008",
     "year": "2008",
-    "citations": 420,
+    "citations": 421,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:_FxGoFyzp5QC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -19662,7 +19701,7 @@
     "authors": "CS Zerefos, VT Gerogiannis, D Balis, SC Zerefos, A Kazantzidis",
     "publication": "Atmospheric Chemistry and Physics 7 (15), 4027-4042, 2007",
     "year": "2007",
-    "citations": 113,
+    "citations": 114,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:WC9gN4BGCRcC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -19909,7 +19948,7 @@
     "authors": "MI Desai, GM Mason, RE Gold, SM Krimigis, CMS Cohen, RA Mewaldt, ...",
     "publication": "Space science reviews 130 (1), 243-253, 2007",
     "year": "2007",
-    "citations": 15,
+    "citations": 16,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:4X0JR2_MtJMC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -20000,7 +20039,7 @@
     "authors": "IS Travlos, G Economou, AI Karamanos",
     "publication": "Journal of Arid Environments 68 (3), 501-507, 2007",
     "year": "2007",
-    "citations": 84,
+    "citations": 83,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=9jF1GewAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jF1GewAAAAJ:NMxIlDl6LWMC",
     "scholarProfileId": "9jF1GewAAAAJ",
     "researchers": [
@@ -20104,7 +20143,7 @@
     "authors": "CC Repapis, CM Philandras, PD Kalabokas, P Zanis, CS Zerefos",
     "publication": "Global Nest Journal 9 (2), 107-116, 2007",
     "year": "2007",
-    "citations": 20,
+    "citations": 21,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:owLR8QvbtFgC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -20338,7 +20377,7 @@
     "authors": "S Krimigis",
     "publication": "European Planetary Science Congress 2007, 961, 2007",
     "year": "2007",
-    "citations": 0,
+    "citations": 1,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:3_LpOwP6eMYC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -20533,7 +20572,7 @@
     "authors": "D Founda, D Melas, S Lykoudis, I Lisaridis, E Gerasopoulos, ...",
     "publication": "Atmospheric chemistry and physics 7 (21), 5543-5553, 2007",
     "year": "2007",
-    "citations": 174,
+    "citations": 175,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:bFI3QPDXJZMC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -21196,7 +21235,7 @@
     "authors": "U Kânoğlu, C Synolakis",
     "publication": "Physical Review Letters 97 (14), 148501, 2006",
     "year": "2006",
-    "citations": 139,
+    "citations": 140,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:9ZlFYXVOiuMC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -21326,7 +21365,7 @@
     "authors": "J Luterbacher, E Xoplaki, C Casty, H Wanner, A Pauling, M Küttel, ...",
     "publication": "Developments in Earth and environmental Sciences 4, 27-148, 2006",
     "year": "2006",
-    "citations": 311,
+    "citations": 310,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:kz9GbA2Ns4gC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -21417,7 +21456,7 @@
     "authors": "EA Okal, HM Fritz, PE Raad, C Synolakis, Y Al-Shijbi, M Al-Saifi",
     "publication": "Earthquake Spectra 22 (3_suppl), 203-218, 2006",
     "year": "2006",
-    "citations": 132,
+    "citations": 133,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:RHpTSmoSYBkC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -21613,7 +21652,7 @@
     "publication": "36th COSPAR Scientific Assembly 36, 3155, 2006",
     "year": "2006",
     "citations": 0,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:RVqaWcrwK10C",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=700&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:RVqaWcrwK10C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -21898,7 +21937,7 @@
     "authors": "JC Borrero, K Sieh, M Chlieh, CE Synolakis",
     "publication": "Proceedings of the National Academy of Sciences 103 (52), 19673-19677, 2006",
     "year": "2006",
-    "citations": 191,
+    "citations": 192,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:4TOpqqG69KYC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -22132,7 +22171,7 @@
     "authors": "R Sausen, I Isaksen, V Grewe, D Hauglustaine, DS Lee, G Myhre, ...",
     "publication": "",
     "year": "2005",
-    "citations": 14,
+    "citations": 15,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:X9ykpCP0fEIC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -22418,7 +22457,7 @@
     "authors": "GC Anagnostopoulos, D Efthymiadis, ET Sarris, SM Krimigis",
     "publication": "Journal of Geophysical Research: Space Physics 110 (A10), 2005",
     "year": "2005",
-    "citations": 16,
+    "citations": 17,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=700&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:bz8QjSJIRt4C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -22522,7 +22561,7 @@
     "authors": "D Lario, RB Decker, S Livi, SM Krimigis, EC Roelof, CT Russell, CD Fry",
     "publication": "Journal of Geophysical Research: Space Physics 110 (A9), 2005",
     "year": "2005",
-    "citations": 51,
+    "citations": 52,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=700&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:4fKUyHm3Qg0C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -22808,7 +22847,7 @@
     "authors": "PLF Liu, TR Wu, F Raichlen, CE Synolakis, JC Borrero",
     "publication": "Journal of fluid Mechanics 536, 107-144, 2005",
     "year": "2005",
-    "citations": 384,
+    "citations": 385,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:zYLM7Y9cAGgC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -23289,7 +23328,7 @@
     "authors": "AS Fokas, D ben-Avraham",
     "publication": "Advances In Scattering And Biomedical Engineering, 260-276, 2004",
     "year": "2004",
-    "citations": 6,
+    "citations": 7,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:9Nmd_mFXekcC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -23315,7 +23354,7 @@
     "authors": "GM Mason, JE Mazur, JR Dwyer, JR Jokipii, RE Gold, SM Krimigis",
     "publication": "The Astrophysical Journal 606 (1), 555-564, 2004",
     "year": "2004",
-    "citations": 207,
+    "citations": 206,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=700&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:4DMP91E08xMC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -23510,7 +23549,7 @@
     "authors": "N Krupp, VM Vasyliunas, J Woch, A Lagg, KK Khurana, MG Kivelson, ...",
     "publication": "Jupiter: The planet, satellites and magnetosphere 1, 617-638, 2004",
     "year": "2004",
-    "citations": 157,
+    "citations": 158,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=700&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:l7t_Zn2s7bgC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -24563,7 +24602,7 @@
     "authors": "PLF Liu, P Lynett, CE Synolakis",
     "publication": "Journal of Fluid Mechanics 478, 101-109, 2003",
     "year": "2003",
-    "citations": 147,
+    "citations": 148,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:YOwf2qJgpHMC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -24706,7 +24745,7 @@
     "authors": "MJ Ablowitz, AS Fokas",
     "publication": "Cambridge university press, 2003",
     "year": "2003",
-    "citations": 1789,
+    "citations": 1793,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:gsN89kCJA0AC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -24785,7 +24824,7 @@
     "publication": "AGU Fall Meeting Abstracts 2003, P52B-06, 2003",
     "year": "2003",
     "citations": 0,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=700&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:s9ia6_kGH2AC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=800&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:s9ia6_kGH2AC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -24862,7 +24901,7 @@
     "authors": "MI Desai, GM Mason, JR Dwyer, JE Mazur, RE Gold, SM Krimigis, ...",
     "publication": "The Astrophysical Journal 588 (2), 1149-1162, 2003",
     "year": "2003",
-    "citations": 239,
+    "citations": 240,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=800&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:0EnyYjriUFMC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -25356,7 +25395,7 @@
     "authors": "AS Fokas",
     "publication": "Academic Press, 2003",
     "year": "2003",
-    "citations": 648,
+    "citations": 652,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:hGdtkIFZdKAC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -25408,7 +25447,7 @@
     "authors": "AC Yalçiner, EN Pelinovsky, E Okal, CE Synolakis",
     "publication": "Springer Science & Business Media, 2003",
     "year": "2003",
-    "citations": 61,
+    "citations": 62,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:_Qo2XoVZTnwC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -26500,7 +26539,7 @@
     "authors": "G Kouvarakis, M Vrekoussis, N Mihalopoulos, K Kourtidis, ...",
     "publication": "Journal of Geophysical Research: Atmospheres 107 (D18), PAU 4-1-PAU 4-14, 2002",
     "year": "2002",
-    "citations": 99,
+    "citations": 100,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:KbBQZpvPDL4C",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -26513,7 +26552,7 @@
     "authors": "GM Mason, ME Wiedenbeck, JA Miller, JE Mazur, ER Christian, ...",
     "publication": "The Astrophysical Journal 574 (2), 1039-1058, 2002",
     "year": "2002",
-    "citations": 165,
+    "citations": 164,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=800&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:ULOm3_A8WrAC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -26526,7 +26565,7 @@
     "authors": "P Formenti, T Reiner, D Sprung, MO Andreae, M Wendisch, H Wex, ...",
     "publication": "Journal of Geophysical Research: Atmospheres 107 (D21), AAC 1-1-AAC 1-15, 2002",
     "year": "2002",
-    "citations": 62,
+    "citations": 63,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:PELIpwtuRlgC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -26540,7 +26579,7 @@
     "publication": "Journal of Geophysical Research: Atmospheres 107 (D21), AAC 2-1-AAC 2-14, 2002",
     "year": "2002",
     "citations": 110,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:Ade32sEp0pkC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:Ade32sEp0pkC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
@@ -26916,7 +26955,7 @@
     "authors": "B Alpar, AC Yalciner, F Imamura, CE Synolakis",
     "publication": "Proceedings of the International Tsunami Symposium ITS, 535-544, 2001",
     "year": "2001",
-    "citations": 22,
+    "citations": 23,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:pqnbT2bcN3wC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -27072,7 +27111,7 @@
     "authors": "KN Anagnostopoulos, M Axenides, EG Floratos, N Tetradis",
     "publication": "Physical Review D 64 (12), 125006, 2001",
     "year": "2001",
-    "citations": 76,
+    "citations": 77,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:7PzlFSSx8tAC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -27150,7 +27189,7 @@
     "authors": "M Axenides, E Floratos, S Komineas, L Perivolaropoulos",
     "publication": "Physical Review Letters 86 (20), 4459, 2001",
     "year": "2001",
-    "citations": 23,
+    "citations": 24,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:BUYA1_V_uYcC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -27566,7 +27605,7 @@
     "authors": "JC Borrero, JF Dolan, CE Synolakis",
     "publication": "Geophysical Research Letters 28 (4), 643-646, 2001",
     "year": "2001",
-    "citations": 89,
+    "citations": 90,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:ZeXyd9-uunAC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -27605,7 +27644,7 @@
     "authors": "AS Fokas, B Pelloni",
     "publication": "Mathematical Proceedings of the Cambridge Philosophical Society 131 (3), 521-543, 2001",
     "year": "2001",
-    "citations": 66,
+    "citations": 67,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:M05iB0D1s5AC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -27787,7 +27826,7 @@
     "authors": "Ö Ceyhan, AS Fokas, M Gürses",
     "publication": "Journal of Mathematical Physics 41 (4), 2251-2270, 2000",
     "year": "2000",
-    "citations": 45,
+    "citations": 46,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:Y0pCki6q_DkC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -27995,7 +28034,7 @@
     "authors": "G Drakou, C Zerefos, I Ziomas, V Ganitis",
     "publication": "Studies in conservation 45 (2), 85-94, 2000",
     "year": "2000",
-    "citations": 18,
+    "citations": 19,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:T_ojBgVMvoEC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -28328,6 +28367,19 @@
     ]
   },
   {
+    "id": "nMuRV_cAAAAJ:_mQi-xiA4oYC",
+    "title": "Chemical ozone loss determined with Match",
+    "authors": "A Schulz, M Rex, NRP Harris, GO Braathen, E Reimer, R Alfer, ...",
+    "publication": "",
+    "year": "1999",
+    "citations": 0,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:_mQi-xiA4oYC",
+    "scholarProfileId": "nMuRV_cAAAAJ",
+    "researchers": [
+      "Christos Zerefos"
+    ]
+  },
+  {
     "id": "nMuRV_cAAAAJ:hkOj_22Ku90C",
     "title": "Chemical ozone loss in the Arctic winter 1994/95 as determined by the Match technique",
     "authors": "M Rex, P Von Der Gathen, GO Braathen, NRP Harris, E Reimer, A Beck, ...",
@@ -28437,7 +28489,7 @@
     "authors": "EG Floratos, GK Leontaris",
     "publication": "Physics Letters B 465 (1-4), 95-100, 1999",
     "year": "1999",
-    "citations": 185,
+    "citations": 186,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:_Qo2XoVZTnwC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -28593,7 +28645,7 @@
     "authors": "DK Haggerty, MI Desai, GM Mason, JR Dwyer, RE Gold, SM Krimigis, ...",
     "publication": "Geophysical research letters 26 (2), 169-172, 1999",
     "year": "1999",
-    "citations": 9,
+    "citations": 10,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=800&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:QYdC8u9Cj1oC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -28853,7 +28905,7 @@
     "authors": "A Kylling, AF Bais, M Blumthaler, J Schreder, CS Zerefos, E Kosmidis",
     "publication": "Journal of Geophysical Research: Atmospheres 103 (D20), 26051-26060, 1998",
     "year": "1998",
-    "citations": 201,
+    "citations": 202,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:86PQX7AUzd4C",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -28879,7 +28931,7 @@
     "authors": "RE Gold, SM Krimigis, SE Hawkins III, DK Haggerty, DA Lohr, E Fiore, ...",
     "publication": "Space Science Reviews 86 (1), 541-562, 1998",
     "year": "1998",
-    "citations": 491,
+    "citations": 493,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=800&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:d1gkVwhDpl0C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -29074,7 +29126,7 @@
     "authors": "M Axenides, E Floratos, A Kehagias",
     "publication": "Physics Letters B 444 (1-2), 190-195, 1998",
     "year": "1998",
-    "citations": 37,
+    "citations": 38,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:5ugPr518TE4C",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -29087,7 +29139,7 @@
     "authors": "VV Titov, CE Synolakis",
     "publication": "Journal of Waterway, Port, Coastal, and Ocean Engineering 124 (4), 157-171, 1998",
     "year": "1998",
-    "citations": 762,
+    "citations": 763,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:u-x6o8ySG0sC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -29230,7 +29282,7 @@
     "authors": "A Papayannis, D Balis, A Bais, H Van der Bergh, B Calpini, E Durieux, ...",
     "publication": "Atmospheric Environment 32 (12), 2193-2201, 1998",
     "year": "1998",
-    "citations": 81,
+    "citations": 82,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:_B80troHkn4C",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -29244,7 +29296,7 @@
     "publication": "GEOPHYSICAL MONOGRAPH-AMERICAN GEOPHYSICAL UNION 103, 281-288, 1998",
     "year": "1998",
     "citations": 12,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=800&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:kFM4V80Y5EsC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=900&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:kFM4V80Y5EsC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -29321,7 +29373,7 @@
     "authors": "GM Mason, RE Gold, SM Krimigis, JE Mazur, GB Andrews, KA Daley, ...",
     "publication": "Space Science Reviews 86 (1), 409-448, 1998",
     "year": "1998",
-    "citations": 260,
+    "citations": 258,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=800&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:eQOLeE2rZwMC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -29712,7 +29764,7 @@
     "publication": "Applied Optics 36 (27), 6875-6886, 1997",
     "year": "1997",
     "citations": 154,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:2v_ZtQDX9iAC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:2v_ZtQDX9iAC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
@@ -29849,13 +29901,26 @@
     ]
   },
   {
+    "id": "nMuRV_cAAAAJ:N6_Y7JlWxwsC",
+    "title": "Testing of the Brewer Umkehr algorithm",
+    "authors": "E Kosmidis, A Bais, K Tourpali, D Balis, I Ziomas, C Zerefos",
+    "publication": "XVIII Quadrennial Ozone Symposium, 1997",
+    "year": "1997",
+    "citations": 0,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:N6_Y7JlWxwsC",
+    "scholarProfileId": "nMuRV_cAAAAJ",
+    "researchers": [
+      "Christos Zerefos"
+    ]
+  },
+  {
     "id": "nMuRV_cAAAAJ:AzKEL7Gb_04C",
     "title": "The effects of air pollution on the respiratory system of coal workers",
     "authors": "L Sichletidis, E Daskalopoulou, I Tsiotsios, D Chloros, I Ziomas, C Zerefos, ...",
     "publication": "European Respiratory Journal. Supplement 10, 1997",
     "year": "1997",
     "citations": 2,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:AzKEL7Gb_04C",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:AzKEL7Gb_04C",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
@@ -30023,7 +30088,7 @@
     "authors": "AS Fokas, QM Liu",
     "publication": "Physical review letters 77 (12), 2347, 1996",
     "year": "1996",
-    "citations": 191,
+    "citations": 192,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:R3hNpaxXUhUC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -30309,7 +30374,7 @@
     "authors": "S Tadepalli, CE Synolakis",
     "publication": "Physical review letters 77 (10), 2141, 1996",
     "year": "1996",
-    "citations": 246,
+    "citations": 247,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:YsMSGLbcyi4C",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -30842,7 +30907,7 @@
     "authors": "MJ Briggs, CE Synolakis, GS Harkins, DR Green",
     "publication": "Pure and applied geophysics 144 (3), 569-593, 1995",
     "year": "1995",
-    "citations": 405,
+    "citations": 406,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:Y0pCki6q_DkC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -30972,7 +31037,7 @@
     "authors": "AS Fokas",
     "publication": "Physica D: Nonlinear Phenomena 87 (1-4), 145-150, 1995",
     "year": "1995",
-    "citations": 696,
+    "citations": 698,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:WJVC3Jt7v1AC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -31050,7 +31115,7 @@
     "authors": "PLF Liu, YS Cho, MJ Briggs, U Kanoglu, CE Synolakis",
     "publication": "Journal of Fluid Mechanics 302, 259-285, 1995",
     "year": "1995",
-    "citations": 681,
+    "citations": 685,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:d1gkVwhDpl0C",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -31297,7 +31362,7 @@
     "authors": "NP Paschalidis, ET Sarris, SM Krimigis, RW McEntire, MD Levine, ...",
     "publication": "Journal of Geophysical Research: Space Physics 99 (A5), 8687-8703, 1994",
     "year": "1994",
-    "citations": 57,
+    "citations": 58,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=900&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:dfsIfKJdRG4C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -31622,7 +31687,7 @@
     "authors": "S Tadepalli, CE Synolakis",
     "publication": "Proceedings: Mathematical and Physical Sciences, 99-112, 1994",
     "year": "1994",
-    "citations": 501,
+    "citations": 502,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:2osOgNQ5qMEC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -31843,7 +31908,7 @@
     "authors": "AS Fokas, B Grammaticos, A Ramani",
     "publication": "Journal of mathematical analysis and applications 180 (2), 342-360, 1993",
     "year": "1993",
-    "citations": 190,
+    "citations": 191,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:hMsQuOkrut0C",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -32571,7 +32636,7 @@
     "authors": "AS Fokas, VE Zakharov",
     "publication": "Journal of Nonlinear Science 2 (1), 109-134, 1992",
     "year": "1992",
-    "citations": 124,
+    "citations": 125,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:ZfRJV9d4-WMC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -33468,7 +33533,7 @@
     "authors": "PM Santini, AS Fokas",
     "publication": "Nonlinear Evolution Equations and Dynamical Systems, 2-13, 1990",
     "year": "1990",
-    "citations": 120,
+    "citations": 121,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:zLWjf1WUPmwC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -33533,7 +33598,7 @@
     "authors": "RE Lopez, DG Sibeck, RW McEntire, SM Krimigis",
     "publication": "Journal of Geophysical Research: Space Physics 95 (A1), 109-117, 1990",
     "year": "1990",
-    "citations": 140,
+    "citations": 141,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=900&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:dhFuZR0502QC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -33599,7 +33664,7 @@
     "publication": "Journal of Geophysical Research: Space Physics 94 (A9), 12003-12008, 1989",
     "year": "1989",
     "citations": 40,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=900&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:wbdj-CoPYUoC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1000&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:wbdj-CoPYUoC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -33624,7 +33689,7 @@
     "authors": "CC Repapis, CJE Schuurmans, CS Zerefos, J Ziomas",
     "publication": "Theoretical and applied climatology 39 (4), 213-217, 1989",
     "year": "1989",
-    "citations": 22,
+    "citations": 23,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:cK4Rrx0J3m0C",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
@@ -33806,7 +33871,7 @@
     "authors": "PA Clarkson, AS Fokas, MJ Ablowitz",
     "publication": "SIAM Journal on Applied Mathematics 49 (4), 1188-1209, 1989",
     "year": "1989",
-    "citations": 147,
+    "citations": 148,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:tzM49s52ZIMC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -34145,7 +34210,7 @@
     "publication": "NSF Award Number 8818634. Directorate for Engineering 88 (8818634), 18634, 1989",
     "year": "1989",
     "citations": 0,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:D_tqNUsBuKoC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:D_tqNUsBuKoC",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
       "Costas Synolakis"
@@ -34664,7 +34729,7 @@
     "authors": "AS Fokas",
     "publication": "World Scientific, Singapore, 1987",
     "year": "1987",
-    "citations": 212,
+    "citations": 213,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:z8nqeaKD1nsC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -35002,7 +35067,7 @@
     "authors": "AS Fokas",
     "publication": "Studies in Applied Mathematics 77 (3), 253-299, 1987",
     "year": "1987",
-    "citations": 471,
+    "citations": 473,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:PELIpwtuRlgC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -35028,7 +35093,7 @@
     "authors": "BH Mauk, SM Krimigis, EP Keath, AF Cheng, TP Armstrong, LJ Lanzerotti, ...",
     "publication": "Journal of Geophysical Research: Space Physics 92 (A13), 15283-15308, 1987",
     "year": "1987",
-    "citations": 154,
+    "citations": 155,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1000&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:7PzlFSSx8tAC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -35106,7 +35171,7 @@
     "authors": "CE Synolakis",
     "publication": "Journal of Fluid Mechanics 185, 523-545, 1987",
     "year": "1987",
-    "citations": 1444,
+    "citations": 1452,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:u5HHmVD_uO8C",
     "scholarProfileId": "Z5AxUbAAAAAJ",
     "researchers": [
@@ -36016,7 +36081,7 @@
     "authors": "EG Floratos, J Iliopoulos, D Zwanziger",
     "publication": "Nuclear Physics B 241 (1), 221-227, 1984",
     "year": "1984",
-    "citations": 55,
+    "citations": 56,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:4JMBOYKVnBMC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -36172,7 +36237,7 @@
     "authors": "AS Fokas, MJ Ablowitz",
     "publication": "Journal of mathematical physics 25 (8), 2494-2505, 1984",
     "year": "1984",
-    "citations": 308,
+    "citations": 309,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:hFOr9nPyWt4C",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -36406,7 +36471,7 @@
     "authors": "E Floratos, J Iliopoulos",
     "publication": "Nuclear Physics B 214 (3), 392-404, 1983",
     "year": "1983",
-    "citations": 117,
+    "citations": 118,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:Y5dfb0dijaUC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -36432,7 +36497,7 @@
     "authors": "SM Krimigis, JF Carbary, EP Keath, TP Armstrong, LJ Lanzerotti, ...",
     "publication": "Journal of Geophysical Research: Space Physics 88 (A11), 8871-8892, 1983",
     "year": "1983",
-    "citations": 590,
+    "citations": 591,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1000&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:qjMakFHDy7sC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -36550,7 +36615,7 @@
     "publication": "Geophysical research letters 10 (7), 525-528, 1983",
     "year": "1983",
     "citations": 17,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1000&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:0KyAp5RtaNEC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1100&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:0KyAp5RtaNEC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -36588,7 +36653,7 @@
     "authors": "AS Fokas, MJ Ablowitz",
     "publication": "Studies in Applied Mathematics 69 (3), 211-228, 1983",
     "year": "1983",
-    "citations": 306,
+    "citations": 307,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:dQ2og3OwTAUC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -36718,7 +36783,7 @@
     "authors": "AS Fokas, MJ Ablowitz",
     "publication": "Studies in Applied Mathematics 68 (1), 1-10, 1983",
     "year": "1983",
-    "citations": 286,
+    "citations": 289,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:t7zJ5fGR-2UC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -36757,7 +36822,7 @@
     "authors": "TP Armstrong, MT Paonessa, EV Bell, SM Krimigis",
     "publication": "Journal of Geophysical Research: Space Physics 88 (A11), 8893-8904, 1983",
     "year": "1983",
-    "citations": 257,
+    "citations": 258,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1000&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:MXK_kJrjxJIC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -36991,7 +37056,7 @@
     "authors": "MJ Ablowitz, AS Fokas, J Satsuma, H Segur",
     "publication": "Journal of Physics A: Mathematical and General 15 (3), 781-786, 1982",
     "year": "1982",
-    "citations": 64,
+    "citations": 63,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:DUooU5lO8OsC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -37017,7 +37082,7 @@
     "authors": "AS Fokas, RL Anderson",
     "publication": "Journal of Mathematical Physics 23 (6), 1066-1073, 1982",
     "year": "1982",
-    "citations": 143,
+    "citations": 144,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:a9-T7VOCCH8C",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -37134,7 +37199,7 @@
     "authors": "AJ Karamanos, J Elston, RM Wadsworth",
     "publication": "Annals of Botany 49 (6), 815-826, 1982",
     "year": "1982",
-    "citations": 45,
+    "citations": 46,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=9jF1GewAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9jF1GewAAAAJ:bEWYMUwI8FkC",
     "scholarProfileId": "9jF1GewAAAAJ",
     "researchers": [
@@ -37196,7 +37261,7 @@
   {
     "id": "z4j5_IIAAAAJ:onKP9CxGSkIC",
     "title": "A post-Voyager view of Jupiter's magnetosphere",
-    "authors": "B Phys, PDSM Krimigis",
+    "authors": "SM Krimigis",
     "publication": "Endeavour 5 (2), 50-60, 1981",
     "year": "1981",
     "citations": 1,
@@ -37369,7 +37434,7 @@
     "publication": "Academy of Athens, 1981",
     "year": "1981",
     "citations": 8,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:jgBuDB5drN8C",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:jgBuDB5drN8C",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
@@ -37629,7 +37694,7 @@
     "publication": "Quadrennial International Ozone Symposium 2, 1091-1097, 1981",
     "year": "1981",
     "citations": 4,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:kw52XkFRtyQC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:kw52XkFRtyQC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
@@ -37719,7 +37784,7 @@
     "authors": "B Fuchssteiner, AS Fokas",
     "publication": "Physica D: Nonlinear Phenomena 4 (1), 47-66, 1981",
     "year": "1981",
-    "citations": 2344,
+    "citations": 2351,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=20dnM4UAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=20dnM4UAAAAJ:1qzjygNMrQYC",
     "scholarProfileId": "20dnM4UAAAAJ",
     "researchers": [
@@ -37772,7 +37837,7 @@
     "publication": "Beitraege zur Physik der Atmosphaere 54 (4), 411-421, 1981",
     "year": "1981",
     "citations": 5,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:SeFeTyx0c_EC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=nMuRV_cAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=nMuRV_cAAAAJ:SeFeTyx0c_EC",
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
@@ -38304,7 +38369,7 @@
     "authors": "EG Floratos, DA Ross, CT Sachrajda",
     "publication": "Nuclear Physics B 152 (3-4), 493-520, 1979",
     "year": "1979",
-    "citations": 416,
+    "citations": 417,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:M05iB0D1s5AC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -39019,7 +39084,7 @@
     "authors": "EG Floratos, DA Ross, CT Sachrajda",
     "publication": "Nuclear Physics B 129 (1), 66-88, 1977",
     "year": "1977",
-    "citations": 755,
+    "citations": 757,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=el&user=mRVqqoUAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=mRVqqoUAAAAJ:HDshCWvjkbEC",
     "scholarProfileId": "mRVqqoUAAAAJ",
     "researchers": [
@@ -39214,7 +39279,7 @@
     "authors": "SM Krimigis, TP Armstrong, WI Axford, CO Bostrom, CY Fan, G Gloeckler, ...",
     "publication": "Space Science Reviews 21 (3), 329-354, 1977",
     "year": "1977",
-    "citations": 308,
+    "citations": 309,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1100&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:YsMSGLbcyi4C",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
@@ -39228,7 +39293,7 @@
     "publication": "International Cosmic Ray Conference 5, 280, 1977",
     "year": "1977",
     "citations": 13,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1100&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:HeT0ZceujKMC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1200&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:HeT0ZceujKMC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -40619,7 +40684,7 @@
     "publication": "TRANSACTIONS-AMERICAN GEOPHYSICAL UNION 51 (11), 798-+, 1970",
     "year": "1970",
     "citations": 0,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1200&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:mel-f30kHHgC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1300&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:mel-f30kHHgC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -41932,7 +41997,7 @@
     "publication": "Proceedings of the Iowa Academy of Science 70 (1), 393-402, 1963",
     "year": "1963",
     "citations": 2,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1300&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:iyewoVqAXLQC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=z4j5_IIAAAAJ&cstart=1400&pagesize=100&sortby=pubdate&citation_for_view=z4j5_IIAAAAJ:iyewoVqAXLQC",
     "scholarProfileId": "z4j5_IIAAAAJ",
     "researchers": [
       "Stamatios Krimigis"
@@ -42976,6 +43041,19 @@
     "scholarProfileId": "nMuRV_cAAAAJ",
     "researchers": [
       "Christos Zerefos"
+    ]
+  },
+  {
+    "id": "Z5AxUbAAAAAJ:yY3RG6sOEgwC",
+    "title": "The Oceanography Society-Oceanology International Americas (TOS-OIA) 2003 Ocean Conference",
+    "authors": "E Tziperman, P Wadhams, C Synolakis, W Münk",
+    "publication": "",
+    "year": "",
+    "citations": 0,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Z5AxUbAAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=Z5AxUbAAAAAJ:yY3RG6sOEgwC",
+    "scholarProfileId": "Z5AxUbAAAAAJ",
+    "researchers": [
+      "Costas Synolakis"
     ]
   },
   {
